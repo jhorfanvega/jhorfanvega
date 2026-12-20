@@ -1,8 +1,8 @@
-<!-- ═══════════ HERO CARD (diseño tipo matriz, como la imagen) ═══════════ -->
+<!-- ═══════════ HERO CARD (Mark, sin marca de agua) ═══════════ -->
 <div align="center">
   <a href="https://github.com/jhorfanvega">
     <img
-      src="https://www.gitskins.com/api/section/hero?username=jhorfanvega&theme=aurora&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F255987851%3Fu%3D945c59b17094f83f3316c1b3afb52440b1d6811f%26v%3D4&label=Jhorfan%20Vega&mode=dark&pv=TJkp9NpIE4qyfQhp"
+      src="https://mark.sylphx.com/api/v1/mark/hero?type=aurora&theme=dark&text=Jhorfan%20Vega&desc=Full%20Stack%20Developer"
       alt="Jhorfan Vega"
       width="100%"
     />
