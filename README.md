@@ -80,20 +80,17 @@
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JhorfanVega&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JhorfanVega&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=JhorfanVega&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=JhorfanVega&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JhorfanVega&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
+<!-- Tarjeta de resumen de perfil (alternativa estable al gráfico de actividad) -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JhorfanVega&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph"/>
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JhorfanVega&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="Trophies"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JhorfanVega&theme=tokyonight" alt="Profile Summary"/>
 </p>
 
 <!-- Separador animado -->
@@ -122,5 +119,3 @@
 
 <!-- Banner animado inferior -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1E3A8A,100:0F172A&height=120&section=footer" />
-
-
